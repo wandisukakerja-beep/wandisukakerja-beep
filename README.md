@@ -1,16 +1,21 @@
-## Hi there 👋
+## Wandi Maulana
 
-<!--
-**wandisukakerja-beep/wandisukakerja-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Manager specializing in Warehouse Management Systems (WMS/OMS), supply-chain ledger reconciliation, and read-only Solana on-chain accounting tools.
 
-Here are some ideas to get you started:
+### Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[RentSweep — Solana Rent Audit Ledger](https://wandisukakerja-beep.github.io/rentsweep/)** ([Source](https://github.com/wandisukakerja-beep/rentsweep))
+- Read-only Solana JSON-RPC auditor for SPL Token and Token-2022 accounts (Mainnet Beta & Devnet, plus optional custom HTTPS RPC).
+- **WMS-style chained voucher references (`RLE-0001` -> `prevRef`)** with automated zero-overlap, chain-integrity, and 0-lamport-variance QA.
+- **Solana protocol safety guards**: automatically detects and excludes `frozen`, foreign `closeAuthority`, and Token-2022 `withheldAmount` accounts from close scripts.
+- **12-closes/tx MTU batching calculator** (`5,000` lamports/tx base fee) with dual local export modes: `spl-token close` CLI (`.sh`) and `@solana/web3.js` batched transactions (`.mjs`), plus accounting CSV export.
+
+### Focus Areas
+- **Solana & Web3**: JSON-RPC, SPL Token, Token-2022 extensions, rent accounting, safe non-custodial CLI/Web3.js tooling
+- **Product & Operations**: WMS/OMS inventory ledgers, stock reconciliation, QA automation, operational analytics
+- **Engineering Stack**: JavaScript / TypeScript, Python, Google Apps Script, HTML/CSS, SQL
+
+### Links
+- Superteam Earn: https://superteam.fun/earn/t/gondrongless
+- X (Twitter): https://x.com/wandimaulanaa
+- LinkedIn: https://www.linkedin.com/in/wandi-maulana-72186a190/
